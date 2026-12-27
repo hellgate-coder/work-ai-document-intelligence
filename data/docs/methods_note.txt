@@ -1,0 +1,1 @@
+Documents are split into overlapping chunks of about five hundred tokens. Each chunk is indexed so that the search can return the passage, not only the file name.

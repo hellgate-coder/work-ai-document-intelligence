@@ -1,0 +1,1 @@
+The two-week pilot tested semantic search across the team's report archive. Eight users ran queries and reported that results were found faster than keyword search for concept-level questions.
